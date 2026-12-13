@@ -1,0 +1,12 @@
+{
+  "customerID": "4003-OCTMP",
+  "tenure": 31,
+  "MonthlyCharges": 64.0,
+  "TotalCharges": 1910.75,
+  "Contract": "One year",
+  "InternetService": "DSL",
+  "TechSupport": "Yes",
+  "OnlineSecurity": "Yes",
+  "PaperlessBilling": "Yes",
+  "PaymentMethod": "Electronic check"
+}

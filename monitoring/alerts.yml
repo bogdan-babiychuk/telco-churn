@@ -1,0 +1,13 @@
+groups:
+  - name: quality
+    rules:
+      - alert: F1BelowTarget
+        expr: churn_f1 < 0.60
+        for: 10s
+        annotations:
+          summary: "F1 модели A ниже 0.60"
+      - alert: PriceDrift
+        expr: churn_price_ks > 0.15
+        for: 10s
+        annotations:
+          summary: "Изменилось распределение платежей"

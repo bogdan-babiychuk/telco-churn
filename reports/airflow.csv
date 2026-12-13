@@ -1,0 +1,5 @@
+run_id,task_id,state
+manual__2026-12-11T00:00:00+00:00,check_drift,success
+manual__2026-12-12T00:00:00+00:00,check_drift,success
+manual__2026-12-11T00:00:00+00:00,train_and_register,skipped
+manual__2026-12-12T00:00:00+00:00,train_and_register,success

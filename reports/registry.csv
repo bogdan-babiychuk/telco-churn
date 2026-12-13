@@ -1,0 +1,4 @@
+name,version,current_stage,run_id
+telco-churn,1,Production,af552488c4d44c419ebfec56592d3b58
+telco-churn,2,Archived,d77d883fcd4d4e16a199e0ea3d085867
+telco-churn,3,Staging,01bf3e0f94834a1f9c6c5b2fa6eb5252

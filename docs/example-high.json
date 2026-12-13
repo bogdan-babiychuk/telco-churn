@@ -1,0 +1,12 @@
+{
+  "customerID": "1400-MMYXY",
+  "tenure": 3,
+  "MonthlyCharges": 105.9,
+  "TotalCharges": 334.65,
+  "Contract": "Month-to-month",
+  "InternetService": "Fiber optic",
+  "TechSupport": "No",
+  "OnlineSecurity": "No",
+  "PaperlessBilling": "Yes",
+  "PaymentMethod": "Electronic check"
+}

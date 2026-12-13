@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "data": {
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "PriceDrift",
+          "instance": "host.docker.internal:18080",
+          "job": "churn"
+        },
+        "annotations": {
+          "summary": "Изменилось распределение платежей"
+        },
+        "state": "firing",
+        "activeAt": "2026-12-13T15:20:28.581664776Z",
+        "value": "2.871511542451107e-01"
+      }
+    ]
+  }
+}

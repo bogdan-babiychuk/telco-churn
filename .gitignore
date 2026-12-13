@@ -1,0 +1,18 @@
+.venv/
+.airflow-env/
+.airflow/
+__pycache__/
+.*_cache/
+*.log
+*.db*
+mlruns/
+runtime/
+.ipynb_checkpoints/
+.DS_Store
+.env
+
+# Личные материалы для записи видео
+docs/0[1-5].md
+docs/sp/
+docs/speech/
+docs/video-commands.txt
